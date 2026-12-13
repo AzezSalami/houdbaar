@@ -61,6 +61,9 @@ dependencies {
 
     implementation("androidx.work:work-runtime-ktx:2.10.0")
 
+    // Play services pulls in an old Fragment; ActivityResult APIs need >= 1.3.0.
+    implementation("androidx.fragment:fragment-ktx:1.8.5")
+
     // Barcode scanner UI from Google Play services: no camera permission needed.
     implementation("com.google.android.gms:play-services-code-scanner:16.1.0")
 
