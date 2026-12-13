@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Houdbaar</string>
+    <string name="default_pantry">Home</string>
+    <string-array name="default_locations">
+        <item>Cupboard</item>
+        <item>Fridge</item>
+        <item>Freezer</item>
+    </string-array>
+
+    <!-- Tabs -->
+    <string name="tab_stock">Stock</string>
+    <string name="tab_calendar">Calendar</string>
+    <string name="tab_add">Add</string>
+    <string name="tab_emergency">Emergency</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="today">today</string>
+    <string name="tomorrow">tomorrow</string>
+    <string name="yesterday">yesterday</string>
+    <plurals name="in_days">
+        <item quantity="one">in %d day</item>
+        <item quantity="other">in %d days</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <plurals name="days_short">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="expired">Expired</string>
+    <string name="pieces">%d pcs</string>
+    <string name="less">Less</string>
+    <string name="more">More</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="rename">Rename</string>
+    <string name="done">Done</string>
+    <string name="add">Add</string>
+    <string name="none">None</string>
+
+    <!-- Stocks -->
+    <string name="manage_stocks">Manage stocks…</string>
+    <string name="your_stocks">Your stocks</string>
+    <string name="stocks_explainer">Keep separate stocks side by side, for example at home, at work, in a holiday home or for a parent you care for. Each stock has its own products.</string>
+    <string name="new_stock_name">Name of new stock</string>
+    <string name="add_stock">Add stock</string>
+    <string name="delete_stock_title">Delete “%s”?</string>
+    <string name="delete_stock_text">All products in this stock will be deleted as well.</string>
+
+    <!-- Stock screen -->
+    <string name="search_stock">Search stock</string>
+    <string name="filter">Filter by place</string>
+    <string name="all_places">All places</string>
+    <string name="show_emergency">Show emergency stock</string>
+    <string name="empty_stock_title">Your stock is still empty</string>
+    <string name="empty_stock_text">Scan a barcode, say what you bought, or type it. You\'ll see what expires first at the top.</string>
+    <string name="nothing_matches">Nothing matches your search</string>
+    <string name="add_first_product">Add a product</string>
+
+    <!-- Product sheet -->
+    <string name="counts_for_emergency">Counts for emergency stock: %s</string>
+    <string name="barcode_value">Barcode %s</string>
+    <string name="book_off">Book off</string>
+    <string name="how_many">How many?</string>
+    <string name="used_up">Used</string>
+    <string name="thrown_away">Thrown away</string>
+    <string name="delete_item_title">Delete “%s”?</string>
+    <string name="delete_item_text">This removes the product without booking it as used or thrown away.</string>
+
+    <!-- Calendar -->
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="previous_products">Previous products</string>
+    <string name="next_products">Next products</string>
+    <string name="nothing_this_month">Nothing expires this month.</string>
+    <string name="show_whole_month">Show the whole month</string>
+
+    <!-- Add / edit -->
+    <string name="add_title">Add a product</string>
+    <string name="edit_title">Edit product</string>
+    <string name="scan">Scan</string>
+    <string name="speak">Speak</string>
+    <string name="sentence">Sentence</string>
+    <string name="voice_prompt">Say what it is, how many, and until when it keeps</string>
+    <string name="voice_unavailable">Speech recognition is not available. Type a sentence instead, or use the microphone on your keyboard.</string>
+    <string name="voice_example">For example: “Bananas, four pieces, keeps three more days”</string>
+    <string name="sentence_help">Type or dictate (with the keyboard microphone) what it is, how many, and until when it keeps.</string>
+    <string name="understand">Understand</string>
+    <string name="you_said">You said: “%s”</string>
+    <string name="understood">%1$d× %2$s, until %3$s</string>
+    <string name="check_and_save">Check below and tap Add.</string>
+    <string name="looking_up">Looking up product…</string>
+    <string name="barcode_not_found">Product not found. Type the name: next time this barcode is recognised.</string>
+    <string name="scan_failed">Scanning didn\'t work. Is Google Play services up to date?</string>
+    <string name="choose_photo">Choose photo</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="product">Product</string>
+    <string name="product_hint">e.g. Rice</string>
+    <string name="expiry_date">Best before date</string>
+    <string name="plus_3_days">+3 days</string>
+    <string name="plus_1_week">+1 week</string>
+    <string name="plus_1_month">+1 month</string>
+    <string name="plus_6_months">+6 months</string>
+    <string name="plus_1_year">+1 year</string>
+    <string name="plus_2_years">+2 years</string>
+    <string name="quantity">Quantity</string>
+    <string name="content">Contents (optional)</string>
+    <string name="location">Place</string>
+    <string name="emergency_group">Emergency stock</string>
+    <string name="emergency_group_help">Does this count towards your emergency stock? Pick the food group.</string>
+    <string name="amount_per_piece">Amount per piece (%s)</string>
+    <string name="amount_help">Leave empty to use the contents above.</string>
+    <string name="add_to_stock">Add to stock</string>
+    <string name="name_required">Enter a product name first</string>
+    <string name="added">Added %s</string>
+
+    <!-- Emergency -->
+    <string name="emergency_title">Emergency stock</string>
+    <string name="emergency_intro">What you have at home if the shops are closed for a while, per group compared with a recommended amount. It is part of your normal stock, so you\'ll also be reminded before it expires.</string>
+    <string name="groups_ok">%1$d of %2$d</string>
+    <string name="groups_ok_for">groups at target for %1$d people, %2$d days</string>
+    <string name="people">People</string>
+    <string name="days">Days</string>
+    <string name="n_days">%d days</string>
+    <string name="days_advice">The Dutch government advises 3 days; researchers from Clingendael and Erasmus University advise 8.</string>
+    <string name="have_of_need">%1$s of %2$s %3$s</string>
+    <string name="at_target">at target</string>
+    <string name="nothing_in_group">Nothing in this group yet.</string>
+    <string name="add_to_group">Add a product to this group</string>
+    <string name="emergency_footnote">Recommended amounts per person per day are rough guidelines (water: 3 litres). Products past their date don\'t count. Tip: tap water in a jerrycan counts too; refresh it every six months.</string>
+    <string name="group_water">Water</string>
+    <string name="group_grains">Bread, rice, pasta</string>
+    <string name="group_veg">Vegetables and legumes</string>
+    <string name="group_fruit">Fruit and nuts</string>
+    <string name="group_dairy">Dairy</string>
+    <string name="group_protein">Fish, meat, alternatives</string>
+    <string name="group_fats">Fats and oils</string>
+
+    <!-- Settings -->
+    <string name="notifications">Notifications</string>
+    <string name="notifications_help">You get one reminder per product before it expires. If nothing is due that day, you get nothing.</string>
+    <string name="remind_me">Remind me</string>
+    <string name="lead_same_day">on the day itself</string>
+    <plurals name="lead_days_before">
+        <item quantity="one">%d day before</item>
+        <item quantity="other">%d days before</item>
+    </plurals>
+    <string name="at_time">At</string>
+    <string name="test_notification">Send a test notification</string>
+    <string name="notifications_off">Notifications are turned off for Houdbaar in Android settings.</string>
+    <string name="nothing_to_notify">Add a product first.</string>
+    <string name="locations">Places</string>
+    <string name="new_location">New place</string>
+    <string name="history">Last 30 days</string>
+    <string name="history_summary">Used: %1$d · Thrown away: %2$d</string>
+    <string name="data">Your data</string>
+    <string name="data_help">Everything stays on this phone. No account, no server, no ads. Android\'s backup can include it in your Google backup. You can also export a file and import it on another phone.</string>
+    <string name="export">Export</string>
+    <string name="import_backup">Import</string>
+    <string name="export_done">Exported</string>
+    <string name="export_failed">Export failed</string>
+    <plurals name="import_done">
+        <item quantity="one">Imported %d product</item>
+        <item quantity="other">Imported %d products</item>
+    </plurals>
+    <string name="import_failed">This file could not be imported</string>
+    <string name="about">About</string>
+    <string name="about_text">Houdbaar %s. Product data from Open Food Facts (Open Database License). When you scan, only the barcode is sent to Open Food Facts.</string>
+
+    <!-- Notifications -->
+    <string name="channel_name">Expiry reminders</string>
+    <string name="channel_description">Reminders before products expire</string>
+    <plurals name="notification_title">
+        <item quantity="one">%d product is about to expire</item>
+        <item quantity="other">%d products are about to expire</item>
+    </plurals>
+</resources>
