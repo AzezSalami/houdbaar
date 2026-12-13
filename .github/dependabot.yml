@@ -1,0 +1,40 @@
+version: 2
+updates:
+  # Gradle: Android Gradle Plugin, Kotlin, KSP and app libraries
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: daily
+      time: "06:00"
+      timezone: Europe/Amsterdam
+    open-pull-requests-limit: 10
+    groups:
+      # Kotlin, the Compose compiler plugin and KSP must move in lockstep
+      kotlin:
+        patterns:
+          - "org.jetbrains.kotlin*"
+          - "com.google.devtools.ksp*"
+      compose:
+        patterns:
+          - "androidx.compose*"
+      androidx:
+        patterns:
+          - "androidx.*"
+        exclude-patterns:
+          - "androidx.compose*"
+    commit-message:
+      prefix: "deps"
+
+  # GitHub Actions used in the workflows
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+      time: "06:00"
+      timezone: Europe/Amsterdam
+    groups:
+      actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "ci"
