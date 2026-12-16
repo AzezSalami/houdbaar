@@ -13,8 +13,23 @@ android {
         applicationId = "app.houdbaar"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        // CI passes -PversionCode / -PversionName so every release can be installed over the last one.
+        versionCode = (project.findProperty("versionCode") as String?)?.toInt() ?: 1
+        versionName = (project.findProperty("versionName") as String?) ?: "1.0"
+    }
+
+    // Release key comes from environment variables (set by CI from repository secrets).
+    // Without them, release builds fall back to the debug key.
+    val releaseKeystore = System.getenv("HOUDBAAR_KEYSTORE")
+    signingConfigs {
+        if (releaseKeystore != null) {
+            create("release") {
+                storeFile = file(releaseKeystore)
+                storePassword = System.getenv("HOUDBAAR_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("HOUDBAAR_KEY_ALIAS")
+                keyPassword = System.getenv("HOUDBAAR_KEY_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
@@ -22,9 +37,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // Signed with the debug key so you can install the release APK directly.
-            // For the Play Store, create your own upload key and signingConfig.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName(if (releaseKeystore != null) "release" else "debug")
         }
     }
     compileOptions {
